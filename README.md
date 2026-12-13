@@ -17,5 +17,5 @@ Explore my Data Science and Machine Learning projects in my [Portfolio](https://
 
 ### 👋🏻 Connect with Me
 
-- [LinkedIn](YOUR_LINKEDIN_URL)
+- [LinkedIn](https://www.linkedin.com/in/janaki-kulkarni/)
 - [GitHub](https://github.com/janaki-tech)
