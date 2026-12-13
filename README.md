@@ -1,16 +1,21 @@
-## Hi there 👋
+## 🙋🏻‍♀️ Introducing Myself
 
-<!--
-**janaki-tech/janaki-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, I'm Janaki! A Computer Science graduate passionate about Data Engineering, Data Science and Machine Learning. I enjoy working with Python and SQL to explore data, build predictive models and transform raw information into meaningful insights.
 
-Here are some ideas to get you started:
+### 📚 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Explore my Data Science and Machine Learning projects in my [Portfolio](https://github.com/janaki-tech/Portfolio).
+
+### 🛠️ Tools
+
+- **Language:** Python, SQL
+- **Database:** MySQL, PostgreSQL
+- **Data Analysis:** Pandas, NumPy, Excel
+- **Machine Learning:** Scikit-learn, SMOTE, Matplotlib, Seaborn
+- **Visualization:** Power BI, Power Query
+- **Tools:** Jupyter Notebook, VS Code, Streamlit, Git, GitHub, Microsoft Azure
+
+### 👋🏻 Connect with Me
+
+- [LinkedIn](YOUR_LINKEDIN_URL)
+- [GitHub](https://github.com/janaki-tech)
